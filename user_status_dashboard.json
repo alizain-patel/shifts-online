@@ -674,5 +674,18 @@
     "sort_key": "2026-12-08T11:02:19+05:30",
     "note": "",
     "is_at_approved_location": true
+  },
+  {
+    "user_id": "53234bff-130a-44e9-b9a0-b1cfdb963c6f",
+    "name": "Suhas Kesari",
+    "event": "Punch In",
+    "datetime": "08/12/2026 11:07:48 IST",
+    "date": "2026-12-08",
+    "time": "11:07:48",
+    "datetime_iso": "2026-12-08T11:07:48+05:30",
+    "timezone": "IST",
+    "sort_key": "2026-12-08T11:07:48+05:30",
+    "note": "",
+    "is_at_approved_location": true
   }
 ]
