@@ -594,7 +594,7 @@
     "datetime_iso": "2026-12-08T10:01:22+05:30",
     "timezone": "IST",
     "sort_key": "2026-12-08T10:01:22+05:30",
-    "note": "User has left for the day",
+    "note": "",
     "is_at_approved_location": null
   },
   {
@@ -802,7 +802,7 @@
     "datetime_iso": "2026-12-08T19:08:52+05:30",
     "timezone": "IST",
     "sort_key": "2026-12-08T19:08:52+05:30",
-    "note": "User has left for the day",
+    "note": "",
     "is_at_approved_location": false
   },
   {
@@ -815,7 +815,7 @@
     "datetime_iso": "2026-12-08T19:56:37+05:30",
     "timezone": "IST",
     "sort_key": "2026-12-08T19:56:37+05:30",
-    "note": "User has left for the day",
+    "note": "",
     "is_at_approved_location": true
   },
   {
@@ -828,7 +828,7 @@
     "datetime_iso": "2026-12-08T19:58:29+05:30",
     "timezone": "IST",
     "sort_key": "2026-12-08T19:58:29+05:30",
-    "note": "User has left for the day",
+    "note": "",
     "is_at_approved_location": true
   },
   {
@@ -841,7 +841,7 @@
     "datetime_iso": "2026-12-08T20:01:09+05:30",
     "timezone": "IST",
     "sort_key": "2026-12-08T20:01:09+05:30",
-    "note": "User has left for the day",
+    "note": "",
     "is_at_approved_location": false
   },
   {
@@ -854,7 +854,7 @@
     "datetime_iso": "2026-12-08T20:02:05+05:30",
     "timezone": "IST",
     "sort_key": "2026-12-08T20:02:05+05:30",
-    "note": "User has left for the day",
+    "note": "",
     "is_at_approved_location": true
   },
   {
@@ -867,7 +867,7 @@
     "datetime_iso": "2026-12-08T20:04:56+05:30",
     "timezone": "IST",
     "sort_key": "2026-12-08T20:04:56+05:30",
-    "note": "User has left for the day",
+    "note": "",
     "is_at_approved_location": false
   },
   {
@@ -893,7 +893,7 @@
     "datetime_iso": "2026-12-08T20:31:16+05:30",
     "timezone": "IST",
     "sort_key": "2026-12-08T20:31:16+05:30",
-    "note": "User has left for the day",
+    "note": "",
     "is_at_approved_location": false
   }
 ]
