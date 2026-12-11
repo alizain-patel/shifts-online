@@ -1675,5 +1675,18 @@
     "sort_key": "2026-12-11T15:59:55+05:30",
     "note": "",
     "is_at_approved_location": true
+  },
+  {
+    "user_id": "cbcded84-e050-4569-98c0-10fddbefd357",
+    "name": "Vinayak Mandlik",
+    "event": "Punch In",
+    "datetime": "11/12/2026 16:00:28 IST",
+    "date": "2026-12-11",
+    "time": "16:00:28",
+    "datetime_iso": "2026-12-11T16:00:28+05:30",
+    "timezone": "IST",
+    "sort_key": "2026-12-11T16:00:28+05:30",
+    "note": "",
+    "is_at_approved_location": true
   }
 ]
