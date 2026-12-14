@@ -362,5 +362,31 @@
     "sort_key": "2026-12-14T10:13:21+05:30",
     "note": "",
     "is_at_approved_location": null
+  },
+  {
+    "user_id": "7e559b4c-660d-4e63-a8b2-0c223c968ce3",
+    "name": "Joshua Dsouza",
+    "event": "Punch In",
+    "datetime": "14/12/2026 10:41:12 IST",
+    "date": "2026-12-14",
+    "time": "10:41:12",
+    "datetime_iso": "2026-12-14T10:41:12+05:30",
+    "timezone": "IST",
+    "sort_key": "2026-12-14T10:41:12+05:30",
+    "note": "",
+    "is_at_approved_location": true
+  },
+  {
+    "user_id": "ba1c916b-8e81-48d9-8ffe-0dfc63cee87f",
+    "name": "Manesh Chindarkar",
+    "event": "Punch In",
+    "datetime": "14/12/2026 10:44:08 IST",
+    "date": "2026-12-14",
+    "time": "10:44:08",
+    "datetime_iso": "2026-12-14T10:44:08+05:30",
+    "timezone": "IST",
+    "sort_key": "2026-12-14T10:44:08+05:30",
+    "note": "",
+    "is_at_approved_location": true
   }
 ]
