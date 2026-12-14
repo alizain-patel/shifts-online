@@ -479,5 +479,18 @@
     "sort_key": "2026-12-14T12:10:10+05:30",
     "note": "",
     "is_at_approved_location": true
+  },
+  {
+    "user_id": "ba1c916b-8e81-48d9-8ffe-0dfc63cee87f",
+    "name": "Manesh Chindarkar",
+    "event": "Break Start",
+    "datetime": "14/12/2026 13:34:25 IST",
+    "date": "2026-12-14",
+    "time": "13:34:25",
+    "datetime_iso": "2026-12-14T13:34:25+05:30",
+    "timezone": "IST",
+    "sort_key": "2026-12-14T13:34:25+05:30",
+    "note": "",
+    "is_at_approved_location": true
   }
 ]
