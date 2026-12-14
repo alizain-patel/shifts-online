@@ -557,5 +557,18 @@
     "sort_key": "2026-12-14T15:53:03+05:30",
     "note": "",
     "is_at_approved_location": true
+  },
+  {
+    "user_id": "27b0e2c7-9bdf-44a8-b930-8b3eba44d402",
+    "name": "Shubham Jadhav",
+    "event": "Break Start",
+    "datetime": "14/12/2026 17:05:18 IST",
+    "date": "2026-12-14",
+    "time": "17:05:18",
+    "datetime_iso": "2026-12-14T17:05:18+05:30",
+    "timezone": "IST",
+    "sort_key": "2026-12-14T17:05:18+05:30",
+    "note": "",
+    "is_at_approved_location": false
   }
 ]
