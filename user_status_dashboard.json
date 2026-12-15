@@ -1012,5 +1012,18 @@
     "sort_key": "2026-12-15T18:59:32+05:30",
     "note": "",
     "is_at_approved_location": false
+  },
+  {
+    "user_id": "53234bff-130a-44e9-b9a0-b1cfdb963c6f",
+    "name": "Suhas Kesari",
+    "event": "Break End",
+    "datetime": "15/12/2026 19:30:43 IST",
+    "date": "2026-12-15",
+    "time": "19:30:43",
+    "datetime_iso": "2026-12-15T19:30:43+05:30",
+    "timezone": "IST",
+    "sort_key": "2026-12-15T19:30:43+05:30",
+    "note": "",
+    "is_at_approved_location": false
   }
 ]
