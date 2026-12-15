@@ -776,7 +776,7 @@
     "datetime_iso": "2026-12-15T07:40:42+05:30",
     "timezone": "IST",
     "sort_key": "2026-12-15T07:40:42+05:30",
-    "note": "User has left for the day",
+    "note": "",
     "is_at_approved_location": false
   },
   {
@@ -828,7 +828,7 @@
     "datetime_iso": "2026-12-15T10:52:30+05:30",
     "timezone": "IST",
     "sort_key": "2026-12-15T10:52:30+05:30",
-    "note": "User has left for the day",
+    "note": "",
     "is_at_approved_location": true
   },
   {
@@ -1036,7 +1036,7 @@
     "datetime_iso": "2026-12-15T19:35:00+05:30",
     "timezone": "IST",
     "sort_key": "2026-12-15T19:35:00+05:30",
-    "note": "User has left for the day",
+    "note": "",
     "is_at_approved_location": false
   },
   {
@@ -1049,7 +1049,7 @@
     "datetime_iso": "2026-12-15T20:05:05+05:30",
     "timezone": "IST",
     "sort_key": "2026-12-15T20:05:05+05:30",
-    "note": "User has left for the day",
+    "note": "",
     "is_at_approved_location": true
   },
   {
@@ -1062,7 +1062,7 @@
     "datetime_iso": "2026-12-15T20:18:53+05:30",
     "timezone": "IST",
     "sort_key": "2026-12-15T20:18:53+05:30",
-    "note": "User has left for the day",
+    "note": "",
     "is_at_approved_location": false
   },
   {
@@ -1075,7 +1075,7 @@
     "datetime_iso": "2026-12-15T20:24:18+05:30",
     "timezone": "IST",
     "sort_key": "2026-12-15T20:24:18+05:30",
-    "note": "User has left for the day",
+    "note": "",
     "is_at_approved_location": true
   },
   {
@@ -1088,7 +1088,7 @@
     "datetime_iso": "2026-12-15T20:29:58+05:30",
     "timezone": "IST",
     "sort_key": "2026-12-15T20:29:58+05:30",
-    "note": "User has left for the day",
+    "note": "",
     "is_at_approved_location": true
   },
   {
@@ -1101,7 +1101,7 @@
     "datetime_iso": "2026-12-15T20:57:12+05:30",
     "timezone": "IST",
     "sort_key": "2026-12-15T20:57:12+05:30",
-    "note": "User has left for the day",
+    "note": "",
     "is_at_approved_location": false
   },
   {
@@ -1114,7 +1114,7 @@
     "datetime_iso": "2026-12-15T21:41:21+05:30",
     "timezone": "IST",
     "sort_key": "2026-12-15T21:41:21+05:30",
-    "note": "User has left for the day",
+    "note": "",
     "is_at_approved_location": null
   },
   {
@@ -1127,7 +1127,7 @@
     "datetime_iso": "2026-12-15T22:21:48+05:30",
     "timezone": "IST",
     "sort_key": "2026-12-15T22:21:48+05:30",
-    "note": "User has left for the day",
+    "note": "",
     "is_at_approved_location": false
   }
 ]
