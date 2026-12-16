@@ -1337,5 +1337,18 @@
     "sort_key": "2026-12-16T18:56:38+05:30",
     "note": "",
     "is_at_approved_location": true
+  },
+  {
+    "user_id": "e28c464b-50b3-41ad-8632-3322ce0f5eed",
+    "name": "Shawn Nadar",
+    "event": "Break End",
+    "datetime": "16/12/2026 19:17:29 IST",
+    "date": "2026-12-16",
+    "time": "19:17:29",
+    "datetime_iso": "2026-12-16T19:17:29+05:30",
+    "timezone": "IST",
+    "sort_key": "2026-12-16T19:17:29+05:30",
+    "note": "",
+    "is_at_approved_location": false
   }
 ]
