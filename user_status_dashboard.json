@@ -1792,5 +1792,18 @@
     "sort_key": "2026-12-17T20:48:06+05:30",
     "note": "User has left for the day",
     "is_at_approved_location": false
+  },
+  {
+    "user_id": "53234bff-130a-44e9-b9a0-b1cfdb963c6f",
+    "name": "Suhas Kesari",
+    "event": "Punch Out",
+    "datetime": "17/12/2026 21:12:33 IST",
+    "date": "2026-12-17",
+    "time": "21:12:33",
+    "datetime_iso": "2026-12-17T21:12:33+05:30",
+    "timezone": "IST",
+    "sort_key": "2026-12-17T21:12:33+05:30",
+    "note": "User has left for the day",
+    "is_at_approved_location": false
   }
 ]
