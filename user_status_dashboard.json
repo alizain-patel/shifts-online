@@ -570,5 +570,18 @@
     "sort_key": "2026-12-21T13:37:55+05:30",
     "note": "",
     "is_at_approved_location": true
+  },
+  {
+    "user_id": "ba1c916b-8e81-48d9-8ffe-0dfc63cee87f",
+    "name": "Manesh Chindarkar",
+    "event": "Break End",
+    "datetime": "21/12/2026 14:52:02 IST",
+    "date": "2026-12-21",
+    "time": "14:52:02",
+    "datetime_iso": "2026-12-21T14:52:02+05:30",
+    "timezone": "IST",
+    "sort_key": "2026-12-21T14:52:02+05:30",
+    "note": "",
+    "is_at_approved_location": null
   }
 ]
