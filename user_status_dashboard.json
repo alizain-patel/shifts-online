@@ -351,19 +351,6 @@
     "is_at_approved_location": null
   },
   {
-    "user_id": "8b67200f-f49b-47e3-ba26-5f38e2c99501",
-    "name": "Mayur Divekar",
-    "event": "On Leave",
-    "datetime": "21/12/2026 00:00:00 IST",
-    "date": "2026-12-21",
-    "time": "00:00:00",
-    "datetime_iso": "2026-12-21T00:00:00+05:30",
-    "timezone": "IST",
-    "sort_key": "2026-12-21T00:00:00+05:30",
-    "note": "No punch in on Monday after Friday punch out",
-    "is_at_approved_location": null
-  },
-  {
     "user_id": "27b0e2c7-9bdf-44a8-b930-8b3eba44d402",
     "name": "Shubham Jadhav",
     "event": "Punch In",
@@ -386,7 +373,7 @@
     "datetime_iso": "2026-12-21T10:14:20+05:30",
     "timezone": "IST",
     "sort_key": "2026-12-21T10:14:20+05:30",
-    "note": "User has left for the day",
+    "note": "",
     "is_at_approved_location": true
   },
   {
@@ -412,7 +399,7 @@
     "datetime_iso": "2026-12-21T10:17:54+05:30",
     "timezone": "IST",
     "sort_key": "2026-12-21T10:17:54+05:30",
-    "note": "User has left for the day",
+    "note": "",
     "is_at_approved_location": null
   },
   {
@@ -438,7 +425,7 @@
     "datetime_iso": "2026-12-21T10:46:43+05:30",
     "timezone": "IST",
     "sort_key": "2026-12-21T10:46:43+05:30",
-    "note": "User has left for the day",
+    "note": "",
     "is_at_approved_location": true
   },
   {
@@ -646,7 +633,7 @@
     "datetime_iso": "2026-12-21T16:39:38+05:30",
     "timezone": "IST",
     "sort_key": "2026-12-21T16:39:38+05:30",
-    "note": "User has left for the day",
+    "note": "",
     "is_at_approved_location": false
   },
   {
@@ -776,7 +763,7 @@
     "datetime_iso": "2026-12-21T19:20:13+05:30",
     "timezone": "IST",
     "sort_key": "2026-12-21T19:20:13+05:30",
-    "note": "User has left for the day",
+    "note": "",
     "is_at_approved_location": false
   },
   {
@@ -789,7 +776,7 @@
     "datetime_iso": "2026-12-21T20:14:39+05:30",
     "timezone": "IST",
     "sort_key": "2026-12-21T20:14:39+05:30",
-    "note": "User has left for the day",
+    "note": "",
     "is_at_approved_location": false
   },
   {
@@ -815,7 +802,7 @@
     "datetime_iso": "2026-12-21T20:16:25+05:30",
     "timezone": "IST",
     "sort_key": "2026-12-21T20:16:25+05:30",
-    "note": "User has left for the day",
+    "note": "",
     "is_at_approved_location": true
   },
   {
@@ -828,7 +815,7 @@
     "datetime_iso": "2026-12-21T20:18:30+05:30",
     "timezone": "IST",
     "sort_key": "2026-12-21T20:18:30+05:30",
-    "note": "User has left for the day",
+    "note": "",
     "is_at_approved_location": false
   },
   {
@@ -841,7 +828,7 @@
     "datetime_iso": "2026-12-21T20:28:47+05:30",
     "timezone": "IST",
     "sort_key": "2026-12-21T20:28:47+05:30",
-    "note": "User has left for the day",
+    "note": "",
     "is_at_approved_location": true
   },
   {
@@ -854,7 +841,7 @@
     "datetime_iso": "2026-12-21T20:30:25+05:30",
     "timezone": "IST",
     "sort_key": "2026-12-21T20:30:25+05:30",
-    "note": "User has left for the day",
+    "note": "",
     "is_at_approved_location": false
   },
   {
@@ -867,7 +854,7 @@
     "datetime_iso": "2026-12-21T20:31:02+05:30",
     "timezone": "IST",
     "sort_key": "2026-12-21T20:31:02+05:30",
-    "note": "User has left for the day",
+    "note": "",
     "is_at_approved_location": true
   },
   {
@@ -880,7 +867,7 @@
     "datetime_iso": "2026-12-21T21:26:42+05:30",
     "timezone": "IST",
     "sort_key": "2026-12-21T21:26:42+05:30",
-    "note": "User has left for the day",
+    "note": "",
     "is_at_approved_location": false
   }
 ]
