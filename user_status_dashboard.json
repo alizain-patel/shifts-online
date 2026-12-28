@@ -206,5 +206,18 @@
     "sort_key": "2026-12-28T20:05:03+05:30",
     "note": "User has left for the day",
     "is_at_approved_location": true
+  },
+  {
+    "user_id": "e634f02e-1486-4ec5-9530-a92c2dc93ef8",
+    "name": "Alizain Patel",
+    "event": "Punch Out",
+    "datetime": "28/12/2026 21:01:20 IST",
+    "date": "2026-12-28",
+    "time": "21:01:20",
+    "datetime_iso": "2026-12-28T21:01:20+05:30",
+    "timezone": "IST",
+    "sort_key": "2026-12-28T21:01:20+05:30",
+    "note": "User has left for the day",
+    "is_at_approved_location": false
   }
 ]
