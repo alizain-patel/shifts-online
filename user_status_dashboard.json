@@ -414,5 +414,31 @@
     "sort_key": "2026-12-29T14:40:10+05:30",
     "note": "",
     "is_at_approved_location": null
+  },
+  {
+    "user_id": "27b0e2c7-9bdf-44a8-b930-8b3eba44d402",
+    "name": "Shubham Jadhav",
+    "event": "Break Start",
+    "datetime": "29/12/2026 17:28:39 IST",
+    "date": "2026-12-29",
+    "time": "17:28:39",
+    "datetime_iso": "2026-12-29T17:28:39+05:30",
+    "timezone": "IST",
+    "sort_key": "2026-12-29T17:28:39+05:30",
+    "note": "",
+    "is_at_approved_location": false
+  },
+  {
+    "user_id": "fa098cf2-4cd9-4e93-9124-a28164156181",
+    "name": "Dev Pitalekar",
+    "event": "Break Start",
+    "datetime": "29/12/2026 17:33:16 IST",
+    "date": "2026-12-29",
+    "time": "17:33:16",
+    "datetime_iso": "2026-12-29T17:33:16+05:30",
+    "timezone": "IST",
+    "sort_key": "2026-12-29T17:33:16+05:30",
+    "note": "",
+    "is_at_approved_location": false
   }
 ]
