@@ -752,5 +752,18 @@
     "sort_key": "2026-12-31T09:38:20+05:30",
     "note": "",
     "is_at_approved_location": true
+  },
+  {
+    "user_id": "27b0e2c7-9bdf-44a8-b930-8b3eba44d402",
+    "name": "Shubham Jadhav",
+    "event": "Punch In",
+    "datetime": "31/12/2026 10:00:01 IST",
+    "date": "2026-12-31",
+    "time": "10:00:01",
+    "datetime_iso": "2026-12-31T10:00:01+05:30",
+    "timezone": "IST",
+    "sort_key": "2026-12-31T10:00:01+05:30",
+    "note": "",
+    "is_at_approved_location": false
   }
 ]
