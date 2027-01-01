@@ -973,5 +973,31 @@
     "sort_key": "2026-12-31T23:12:41+05:30",
     "note": "",
     "is_at_approved_location": null
+  },
+  {
+    "user_id": "a53a173f-9a7c-4c4b-875d-7c8edb5b6b7e",
+    "name": "Akash Gitaye",
+    "event": "Punch Out",
+    "datetime": "01/01/2027 11:18:23 IST",
+    "date": "2027-01-01",
+    "time": "11:18:23",
+    "datetime_iso": "2027-01-01T11:18:23+05:30",
+    "timezone": "IST",
+    "sort_key": "2027-01-01T11:18:23+05:30",
+    "note": "User has left for the day",
+    "is_at_approved_location": null
+  },
+  {
+    "user_id": "a53a173f-9a7c-4c4b-875d-7c8edb5b6b7e",
+    "name": "Akash Gitaye",
+    "event": "Punch In",
+    "datetime": "01/01/2027 11:18:27 IST",
+    "date": "2027-01-01",
+    "time": "11:18:27",
+    "datetime_iso": "2027-01-01T11:18:27+05:30",
+    "timezone": "IST",
+    "sort_key": "2027-01-01T11:18:27+05:30",
+    "note": "",
+    "is_at_approved_location": null
   }
 ]
